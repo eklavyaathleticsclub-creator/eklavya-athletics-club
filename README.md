@@ -1,1 +1,0 @@
-Eklavya Athletics Club: frontend and Google Sheets backend. See SETUP.md.
