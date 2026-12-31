@@ -1287,8 +1287,65 @@ footer {
     color: #ea580c;
 }
 
-.approved-reviews{max-width:1200px;margin:auto;padding:0 24px 70px}
-.approved-reviews #list{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+/* Approved Reviews Section */
+.approved-reviews {
+    width: 100%;
+    padding: 45px;
+    border-radius: 20px;
+}
+
+/* Larger Scrollable Reviews Screen */
+.approved-reviews #list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+    height: 550px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: 20px;
+    border-radius: 18px;
+
+    scroll-behavior: smooth;
+    overscroll-behavior: contain;
+}
+
+/* Review Cards */
+.approved-reviews #list > div {
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid rgba(19, 116, 71, 0.15);
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Scrollbar */
+.approved-reviews #list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.approved-reviews #list::-webkit-scrollbar-track {
+    background: #e8f1eb;
+    border-radius: 10px;
+}
+
+.approved-reviews #list::-webkit-scrollbar-thumb {
+    background: #137447;
+    border-radius: 10px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .approved-reviews {
+        padding: 20px;
+    }
+
+    .approved-reviews #list {
+        grid-template-columns: 1fr;
+        height: 420px;
+    }
+}
 
 .contact-enquiry-layout{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1200px;margin:auto;padding:75px 24px}
 .contact-enquiry-layout>section{width:100%;max-width:none;margin:0;padding:0;min-width:0}
